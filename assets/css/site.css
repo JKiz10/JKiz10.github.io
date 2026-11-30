@@ -238,7 +238,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,.reel__track:focus-vi
 .btn--ghost-light{border-color:rgba(255,255,255,.28);color:rgba(255,255,255,.82)}
 .btn--ghost-light:hover{border-color:rgba(255,255,255,.65);color:#fff}
 
-/* The enquiry form is a HoneyBook iframe. It arrives at its own pace and can fail, so the
+/* The enquiry form is a Materio iframe. It arrives at its own pace and can fail, so the
    container holds its own height and the fallback underneath is visible until the iframe
    is actually on the page. */
 .enquiry{margin-top:var(--gap-lg)}
