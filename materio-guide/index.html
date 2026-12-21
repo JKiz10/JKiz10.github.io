@@ -45,7 +45,6 @@
     <div class="cover__in on-dark">
       <p class="eyebrow rv" style="--d:0">Your Materio client guide</p>
       <h1><span class="line"><span style="--d:1">Your project,</span></span><span class="line"><span style="--d:2">all in one place</span></span></h1>
-      <p class="cover__lede rv" style="--d:3">Every item in your home, every decision and every invoice, in one quiet, organized place. Here is how it works.</p>
       <div class="btns rv" style="--d:4">
         <a class="btn btn--solid" href="#start">Begin the guide <span class="arrow" aria-hidden="true"></span></a>
         <a class="btn" href="#film">Watch the walkthrough</a>
@@ -71,10 +70,8 @@
   <div class="film" id="film">
     <div class="film__in on-dark">
       <div>
-        <p class="eyebrow">Video walkthrough</p>
-        <h2>Prefer to watch?</h2>
+        <h2>Video walkthrough</h2>
         <span class="hair"></span>
-        <p>A short tour of Materio, from opening your invitation to approving your first selection.</p>
       </div>
       <!-- LOOM: replace this .video block's inner <div> with the Loom embed <iframe> when the video is ready -->
       <div class="video" data-loom>
@@ -95,7 +92,6 @@
         <p class="eyebrow rv" style="--d:0">Chapter one</p>
         <h2 id="h-start"><span class="line"><span style="--d:1">Your first</span></span><span class="line"><span style="--d:2">five minutes</span></span></h2>
         <span class="hair rv" style="--d:3"></span>
-        <p class="lede rv" style="--d:3">Four small steps and you are in. Tick each one off as you go.</p>
       </header>
       <ol class="steps check" id="checklist">
         <li><span class="numeral">01</span><p><strong>Watch for your invitation.</strong> The email comes from hello@materioapp.com with our logo at the top, and the subject reads "Jennifer Kizzee Design has shared ... with you." If you do not see it, check your spam or promotions folder.</p><label class="tick"><input type="checkbox" id="step-1" aria-label="Step 1 done"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13"/><path d="M8.5 14.5l3.6 3.4 7.4-8"/></svg></label></li>
@@ -106,7 +102,7 @@
       <div class="meter" aria-live="polite"><div class="meter__track"><div class="meter__fill" id="meter"></div></div><span id="meter-text">0 of 4</span></div>
       <div class="pair">
         <figure><button class="frame" type="button"><span class="frame__chrome"><i></i><i></i><i></i><span>Enlarge</span></span><img src="img/invite-email.webp" alt="The Materio invitation email with the Jennifer Kizzee Design logo and a View Project button" width="830" height="960" loading="lazy"></button><figcaption>The invitation email.</figcaption></figure>
-        <figure><button class="frame" type="button"><span class="frame__chrome"><i></i><i></i><i></i><span>Enlarge</span></span><img src="img/create-account.webp" alt="The Materio sign-up screen with Create Account on the left and Continue as Guest on the right" width="1544" height="983" loading="lazy"></button><figcaption>Create your account, rather than continuing as a guest.</figcaption></figure>
+        <figure><button class="frame" type="button"><span class="frame__chrome"><i></i><i></i><i></i><span>Enlarge</span></span><img src="img/create-account.webp" alt="The Materio sign-up screen with Create Account on the left and Continue as Guest on the right" width="1544" height="983" loading="lazy"></button><figcaption>Create your account.</figcaption></figure>
       </div>
       <nav class="next" aria-label="Chapter navigation"></nav>
     </div>
@@ -125,7 +121,7 @@
         <span class="hair rv" style="--d:3"></span>
         <p class="lede rv" style="--d:3">Your dashboard is your starting point. Under Action items for you, it lists everything we have requested from you, such as invoices to pay, design proposals and selections to approve, and change orders to sign.</p>
       </header>
-      <figure><button class="frame" type="button"><span class="frame__chrome"><i></i><i></i><i></i><span>Enlarge</span></span><img src="img/dashboard.webp" alt="The Materio dashboard: the project on the left and three action items on the right" width="2000" height="982" loading="lazy"></button><figcaption>Your project on the left, and Action items for you on the right. Click any action item to go straight to it.</figcaption></figure>
+      <figure><button class="frame" type="button"><span class="frame__chrome"><i></i><i></i><i></i><span>Enlarge</span></span><img src="img/dashboard.webp" alt="The Materio dashboard: the project on the left and three action items on the right" width="2000" height="982" loading="lazy"></button><figcaption>Your dashboard: your project on the left, and Action items for you on the right. Click any action item to go straight to it.</figcaption></figure>
       <h3>The menu on the left</h3>
       <div class="menu">
         <div role="tablist" aria-label="Materio menu" data-tabs>
@@ -134,10 +130,10 @@
           <button role="tab" id="m-notes" aria-controls="p-notes" aria-selected="false" tabindex="-1">Notes</button>
           <button role="tab" id="m-fin" aria-controls="p-fin" aria-selected="false" tabindex="-1">Finances</button>
         </div>
-        <div role="tabpanel" id="p-scope" aria-labelledby="m-scope"><span class="tag">Scope</span><p>Every item in your project, grouped by category or by room, and tagged on your drawings. This is where you find your items. <a href="#items">See chapter three</a></p></div>
-        <div role="tabpanel" id="p-sel" aria-labelledby="m-sel" hidden><span class="tag">Selections</span><p>Items and design proposals we have shared for your review, with due dates and approval buttons. <a href="#selections">See chapter four</a></p></div>
+        <div role="tabpanel" id="p-scope" aria-labelledby="m-scope"><span class="tag">Scope</span><p>Every item in your project, grouped by category or by room, and tagged on your drawings. This is where you find your items.</p></div>
+        <div role="tabpanel" id="p-sel" aria-labelledby="m-sel" hidden><span class="tag">Selections</span><p>Items and design proposals we have shared for your review, with due dates and approval buttons.</p></div>
         <div role="tabpanel" id="p-notes" aria-labelledby="m-notes" hidden><span class="tag">Notes</span><p>Notes we share with you, such as meeting recaps and decisions, kept in one place.</p></div>
-        <div role="tabpanel" id="p-fin" aria-labelledby="m-fin" hidden><span class="tag">Finances</span><p>Your invoices, retainer balance, payments and any change orders to review and sign. <a href="#billing">See chapter six</a></p></div>
+        <div role="tabpanel" id="p-fin" aria-labelledby="m-fin" hidden><span class="tag">Finances</span><p>Your invoices, retainer balance, payments and any change orders to review and sign.</p></div>
       </div>
       <nav class="next" aria-label="Chapter navigation"></nav>
     </div>
@@ -157,7 +153,6 @@
         <p class="lede rv" style="--d:3">Your Scope of work page is the full picture of your home: every item planned for it, with your floor plans and elevations side by side.</p>
       </header>
       <figure><button class="frame" type="button"><span class="frame__chrome"><i></i><i></i><i></i><span>Enlarge</span></span><img src="img/scope.webp" alt="The Scope of work page: the item list grouped by category on the left and the floor plan with highlighted tags on the right" width="2400" height="1260" loading="lazy"></button><figcaption>Your items on the left and your drawings on the right. The highlighted tags on the plan mark where each item goes.</figcaption></figure>
-      <h3>Three ways to look</h3>
       <div class="tabs" role="tablist" aria-label="Ways to view your items" data-tabs>
         <button role="tab" id="v-cat" aria-controls="vp-cat" aria-selected="true">By category</button>
         <button role="tab" id="v-loc" aria-controls="vp-loc" aria-selected="false" tabindex="-1">By location</button>
@@ -170,7 +165,7 @@
       <details><summary>See where it goes</summary><div class="body"><p>Click any item and its tag is highlighted on the drawing. Zoom in for detail, or switch the drawing to full screen for more room.</p></div></details>
       <details><summary>Quantities and totals</summary><div class="body"><p>Each line shows its quantity, and the running total sits at the bottom of the list.</p></div></details>
       <details><summary>No photo yet?</summary><div class="body"><p>Item images appear once we share that selection with you for review. A blank image means it is still in progress on our side.</p></div></details>
-      <details><summary>Have a question about an item?</summary><div class="body"><p>Open it and use Discuss this item. <a href="#comments">See chapter five</a>.</p></div></details>
+      <details><summary>Have a question about an item?</summary><div class="body"><p>Open it and use Discuss this item. More on comments in <a href="#comments">chapter five</a>.</p></div></details>
       <nav class="next" aria-label="Chapter navigation"></nav>
     </div>
   </div>
@@ -189,7 +184,6 @@
         <p class="lede rv" style="--d:3">When selections are ready for you, they appear on your Selections page and you receive an email. This is where you make decisions.</p>
       </header>
       <figure><button class="frame" type="button"><span class="frame__chrome"><i></i><i></i><i></i><span>Enlarge</span></span><img src="img/selections.webp" alt="The Selections page: design proposals at the top, selections by category below, and tabs for Awaiting approval, Approved and To be decided" width="2400" height="986" loading="lazy"></button><figcaption>Design proposals sit at the top, with individual selections below. Use the tabs at the top right to switch between Awaiting approval, Approved and To be decided, and the menu next to "Selections by" to group them by category or by room.</figcaption></figure>
-      <h3>Three steps</h3>
       <ol class="steps">
         <li><span class="numeral">01</span><p><strong>Open Selections</strong> from the menu or from the action on your dashboard.</p></li>
         <li><span class="numeral">02</span><p><strong>Review each item.</strong> Click an item to see its images, details and price. A tag like "4 options" means there are choices to pick from. Every option has been vetted for fit, quality and availability, so choose the one you love.</p></li>
@@ -252,7 +246,6 @@
       <div class="todo" data-checkout><p class="label">Screenshot to add</p><p>An open invoice, or the invoice email, showing the Pay button and checkout page.</p></div>
       <div class="ledger on-dark">
         <p class="eyebrow">Ways to pay</p>
-        <h3>Choose what suits you</h3>
         <div class="ways">
           <div><span class="way">Zelle</span><span class="fee">No fee</span><p>info@jenniferkizzee.com</p><button class="btn copy" type="button" data-copy="info@jenniferkizzee.com">Copy email</button></div>
           <div><span class="way">Check</span><span class="fee">No fee</span></div>
@@ -294,12 +287,6 @@
         <div><span class="label">Look back in Notes</span><p>Meeting recaps and decisions we share are on your Notes page, so there is no need to dig through email.</p></div>
         <div><span class="label">Save your invoices</span><p>Download paid invoices from Finances for your records at any time.</p></div>
       </div>
-      <h3>Quick answers</h3>
-      <details><summary>I cannot find my invitation email</summary><div class="body"><p>It comes from hello@materioapp.com with the subject "Jennifer Kizzee Design has shared ... with you." Check your spam or promotions folder, then contact us and we will resend it.</p></div></details>
-      <details><summary>Do I need to download an app?</summary><div class="body"><p>No. Materio works in any web browser on your computer, tablet or phone. Materio's mobile app is built for design teams, so please use your browser.</p></div></details>
-      <details><summary>Can I just continue as a guest?</summary><div class="body"><p>Please create an account instead. An account is what lets you approve selections and receive updates.</p></div></details>
-      <details><summary>I am not sure about a selection</summary><div class="body"><p>Leave a comment instead of approving and your designer will follow up.</p></div></details>
-      <details><summary>My ACH payment still says Processing</summary><div class="body"><p>That is normal. ACH shows as Processing for up to about four business days, then updates to Paid on its own, so there is no need to pay twice.</p></div></details>
       <nav class="next" aria-label="Chapter navigation"></nav>
     </div>
   </div>
@@ -319,7 +306,7 @@
       </header>
       <div class="contact">
         <a href="tel:+18323047134"><span><small>Phone</small><span class="v">832-304-7134</span></span><span class="arrow" aria-hidden="true"></span></a>
-        <a href="mailto:info@jenniferkizzee.com?subject=Materio%20walkthrough%20call"><span><small>Email to book a call</small><span class="v">info@jenniferkizzee.com</span></span><span class="arrow" aria-hidden="true"></span></a>
+        <a href="mailto:info@jenniferkizzee.com?subject=Materio%20walkthrough%20call"><span><small>Email</small><span class="v">info@jenniferkizzee.com</span></span><span class="arrow" aria-hidden="true"></span></a>
       </div>
       <p class="fine">Please give us 48 hours' notice to schedule a meeting or call.</p>
       <img class="mark" src="img/jennifer-kizzee-tertiary-deep-gray.svg" alt="" width="170" height="100" loading="lazy">

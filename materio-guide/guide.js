@@ -235,7 +235,7 @@
       const done = boxes.filter((b) => b.checked).length;
       boxes.forEach((b) => b.closest('li').classList.toggle('done', b.checked));
       $('#meter').style.width = `${(done / boxes.length) * 100}%`;
-      $('#meter-text').textContent = done === boxes.length ? 'All set. Welcome in.' : `${done} of ${boxes.length}`;
+      $('#meter-text').textContent = `${done} of ${boxes.length}`;
     };
     boxes.forEach((b) => {
       b.checked = Boolean(saved[b.id]);
