@@ -1,0 +1,352 @@
+<!-- private-page -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Your Materio client guide</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="How to use Materio with Jennifer Kizzee Design: create your account, find your items, approve selections, leave comments and pay invoices.">
+<link rel="canonical" href="https://jenniferkizzee.com/materio-guide/">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#EAE3DF">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Jost:wght@300;400;500&display=swap">
+<link rel="preload" as="image" href="img/cover.webp" fetchpriority="high">
+<link rel="stylesheet" href="guide.css?v=3">
+</head>
+<body>
+
+<div class="curtain" id="curtain" aria-hidden="true"><img src="img/jennifer-kizzee-monogram-deep-gray.svg" alt="" width="64" height="64"></div>
+
+<header class="bar clear" id="bar">
+  <a href="#top" aria-label="Jennifer Kizzee Design, back to the cover">
+    <img class="bar__logo bar__logo--d" src="img/jennifer-kizzee-primary-deep-gray.svg" alt="Jennifer Kizzee Design" width="128" height="53">
+    <img class="bar__logo bar__logo--w" src="img/jennifer-kizzee-primary-white.svg" alt="" width="128" height="53">
+  </a>
+  <p class="bar__where" id="where" aria-live="polite"><span class="numeral" id="where-num"></span><span id="where-title">Materio client guide</span></p>
+  <div class="bar__right">
+    <a class="icon-btn" id="pdf-link" href="JKD-Materio-Client-Guide.pdf" target="_blank" rel="noopener"><span class="lbl">PDF</span><span class="arrow" aria-hidden="true"></span></a>
+    <button class="icon-btn" id="open-toc" type="button" aria-expanded="false" aria-controls="toc"><span class="lbl">Contents</span><span class="burger" aria-hidden="true"></span></button>
+  </div>
+  <div class="progress" id="progress"></div>
+</header>
+
+<main id="guide">
+
+<!-- ================= COVER + WELCOME ================= -->
+<section class="chapter" id="top" data-title="Welcome" data-num="" data-thumb="img/cover.webp" aria-label="Welcome">
+  <div class="cover">
+    <img class="cover__img" src="img/cover.webp" alt="A Jennifer Kizzee Design kitchen with a black and brass range hood, walnut island and checkerboard marble floor" width="1600" height="2000" fetchpriority="high">
+    <div class="cover__in on-dark">
+      <p class="eyebrow rv" style="--d:0">Your Materio client guide</p>
+      <h1><span class="line"><span style="--d:1">Your project,</span></span><span class="line"><span style="--d:2">all in one place</span></span></h1>
+      <p class="cover__lede rv" style="--d:3">Every item in your home, every decision and every invoice, in one quiet, organized place. Here is how it works.</p>
+      <div class="btns rv" style="--d:4">
+        <a class="btn btn--solid" href="#start">Begin the guide <span class="arrow" aria-hidden="true"></span></a>
+        <a class="btn" href="#film">Watch the walkthrough</a>
+      </div>
+    </div>
+    <span class="cover__scroll" aria-hidden="true">Scroll</span>
+  </div>
+
+  <div class="welcome">
+    <div>
+      <p class="eyebrow">Welcome</p>
+      <h2>Materio is where your project lives with us</h2>
+      <span class="hair"></span>
+      <p class="lede">It is one place to find every item in your home, review and approve selections, ask questions, and view and pay invoices. This guide walks you through the pieces you will use most.</p>
+      <p class="note">Materio works in any web browser on your computer, tablet or phone, and it is always free for you. There is no app to download: Materio's mobile app is built for design teams, so please use your browser.</p>
+    </div>
+    <nav aria-label="Inside this guide">
+      <p class="eyebrow">Inside this guide</p>
+      <ol class="index" id="index"></ol>
+    </nav>
+  </div>
+
+  <div class="film" id="film">
+    <div class="film__in on-dark">
+      <div>
+        <p class="eyebrow">Video walkthrough</p>
+        <h2>Prefer to watch?</h2>
+        <span class="hair"></span>
+        <p>A short tour of Materio, from opening your invitation to approving your first selection.</p>
+      </div>
+      <!-- LOOM: replace this .video block's inner <div> with the Loom embed <iframe> when the video is ready -->
+      <div class="video" data-loom>
+        <img src="img/ch2-living.webp" alt="" width="1800" height="1200" loading="lazy">
+        <div><div class="play" aria-hidden="true"></div><small>Video coming soon</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= I. GETTING STARTED ================= -->
+<section class="chapter" id="start" data-title="Getting started" data-num="I" data-thumb="img/ch1-entry.webp" aria-labelledby="h-start">
+  <div class="spread">
+    <div class="plate"><img src="img/ch1-entry.webp" alt="An entry hall with a black front door, checkerboard floor and a black iron stair rail" width="1800" height="1200" loading="lazy">
+      <div class="plate__cap"><span class="numeral">I</span><p class="eyebrow">Getting started</p></div></div>
+    <div class="read">
+      <header>
+        <p class="eyebrow rv" style="--d:0">Chapter one</p>
+        <h2 id="h-start"><span class="line"><span style="--d:1">Your first</span></span><span class="line"><span style="--d:2">five minutes</span></span></h2>
+        <span class="hair rv" style="--d:3"></span>
+        <p class="lede rv" style="--d:3">Four small steps and you are in. Tick each one off as you go.</p>
+      </header>
+      <ol class="steps check" id="checklist">
+        <li><span class="numeral">01</span><p><strong>Watch for your invitation.</strong> The email comes from hello@materioapp.com with our logo at the top, and the subject reads "Jennifer Kizzee Design has shared ... with you." If you do not see it, check your spam or promotions folder.</p><label class="tick"><input type="checkbox" id="step-1" aria-label="Step 1 done"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13"/><path d="M8.5 14.5l3.6 3.4 7.4-8"/></svg></label></li>
+        <li><span class="numeral">02</span><p><strong>Click View Project.</strong> This opens your project in your browser.</p><label class="tick"><input type="checkbox" id="step-2" aria-label="Step 2 done"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13"/><path d="M8.5 14.5l3.6 3.4 7.4-8"/></svg></label></li>
+        <li><span class="numeral">03</span><p><strong>Choose Create Account.</strong> Your email is already filled in, so just set a password. Please do not continue as a guest: an account is what lets you approve selections and receive updates.</p><label class="tick"><input type="checkbox" id="step-3" aria-label="Step 3 done"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13"/><path d="M8.5 14.5l3.6 3.4 7.4-8"/></svg></label></li>
+        <li><span class="numeral">04</span><p><strong>Bookmark the page.</strong> Next time, log in and your dashboard will be waiting.</p><label class="tick"><input type="checkbox" id="step-4" aria-label="Step 4 done"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13"/><path d="M8.5 14.5l3.6 3.4 7.4-8"/></svg></label></li>
+      </ol>
+      <div class="meter" aria-live="polite"><div class="meter__track"><div class="meter__fill" id="meter"></div></div><span id="meter-text">0 of 4</span></div>
+      <div class="pair">
+        <figure><button class="frame" type="button"><span class="frame__chrome"><i></i><i></i><i></i><span>Enlarge</span></span><img src="img/invite-email.webp" alt="The Materio invitation email with the Jennifer Kizzee Design logo and a View Project button" width="830" height="960" loading="lazy"></button><figcaption>The invitation email.</figcaption></figure>
+        <figure><button class="frame" type="button"><span class="frame__chrome"><i></i><i></i><i></i><span>Enlarge</span></span><img src="img/create-account.webp" alt="The Materio sign-up screen with Create Account on the left and Continue as Guest on the right" width="1544" height="983" loading="lazy"></button><figcaption>Create your account, rather than continuing as a guest.</figcaption></figure>
+      </div>
+      <nav class="next" aria-label="Chapter navigation"></nav>
+    </div>
+  </div>
+</section>
+
+<!-- ================= II. DASHBOARD ================= -->
+<section class="chapter" id="dashboard" data-title="Your dashboard and menu" data-num="II" data-thumb="img/ch2-living.webp" aria-labelledby="h-dash">
+  <div class="spread">
+    <div class="plate"><img src="img/ch2-living.webp" alt="A living room with a coffered ceiling, tall windows and a crystal chandelier" width="1800" height="1200" loading="lazy">
+      <div class="plate__cap"><span class="numeral">II</span><p class="eyebrow">Find your way around</p></div></div>
+    <div class="read">
+      <header>
+        <p class="eyebrow rv" style="--d:0">Chapter two</p>
+        <h2 id="h-dash"><span class="line"><span style="--d:1">Your dashboard</span></span><span class="line"><span style="--d:2">and menu</span></span></h2>
+        <span class="hair rv" style="--d:3"></span>
+        <p class="lede rv" style="--d:3">Your dashboard is your starting point. Under Action items for you, it lists everything we have requested from you, such as invoices to pay, design proposals and selections to approve, and change orders to sign.</p>
+      </header>
+      <figure><button class="frame" type="button"><span class="frame__chrome"><i></i><i></i><i></i><span>Enlarge</span></span><img src="img/dashboard.webp" alt="The Materio dashboard: the project on the left and three action items on the right" width="2000" height="982" loading="lazy"></button><figcaption>Your project on the left, and Action items for you on the right. Click any action item to go straight to it.</figcaption></figure>
+      <h3>The menu on the left</h3>
+      <div class="menu">
+        <div role="tablist" aria-label="Materio menu" data-tabs>
+          <button role="tab" id="m-scope" aria-controls="p-scope" aria-selected="true">Scope</button>
+          <button role="tab" id="m-sel" aria-controls="p-sel" aria-selected="false" tabindex="-1">Selections</button>
+          <button role="tab" id="m-notes" aria-controls="p-notes" aria-selected="false" tabindex="-1">Notes</button>
+          <button role="tab" id="m-fin" aria-controls="p-fin" aria-selected="false" tabindex="-1">Finances</button>
+        </div>
+        <div role="tabpanel" id="p-scope" aria-labelledby="m-scope"><span class="tag">Scope</span><p>Every item in your project, grouped by category or by room, and tagged on your drawings. This is where you find your items. <a href="#items">See chapter three</a></p></div>
+        <div role="tabpanel" id="p-sel" aria-labelledby="m-sel" hidden><span class="tag">Selections</span><p>Items and design proposals we have shared for your review, with due dates and approval buttons. <a href="#selections">See chapter four</a></p></div>
+        <div role="tabpanel" id="p-notes" aria-labelledby="m-notes" hidden><span class="tag">Notes</span><p>Notes we share with you, such as meeting recaps and decisions, kept in one place.</p></div>
+        <div role="tabpanel" id="p-fin" aria-labelledby="m-fin" hidden><span class="tag">Finances</span><p>Your invoices, retainer balance, payments and any change orders to review and sign. <a href="#billing">See chapter six</a></p></div>
+      </div>
+      <nav class="next" aria-label="Chapter navigation"></nav>
+    </div>
+  </div>
+</section>
+
+<!-- ================= III. ITEMS ================= -->
+<section class="chapter" id="items" data-title="Finding your items" data-num="III" data-thumb="img/ch3-kitchen.webp" aria-labelledby="h-items">
+  <div class="spread">
+    <div class="plate"><img src="img/ch3-kitchen.webp" alt="A kitchen with a black range hood, three brass pendants and walnut cabinetry" width="1400" height="933" loading="lazy">
+      <div class="plate__cap"><span class="numeral">III</span><p class="eyebrow">Scope</p></div></div>
+    <div class="read">
+      <header>
+        <p class="eyebrow rv" style="--d:0">Chapter three</p>
+        <h2 id="h-items"><span class="line"><span style="--d:1">Finding</span></span><span class="line"><span style="--d:2">your items</span></span></h2>
+        <span class="hair rv" style="--d:3"></span>
+        <p class="lede rv" style="--d:3">Your Scope of work page is the full picture of your home: every item planned for it, with your floor plans and elevations side by side.</p>
+      </header>
+      <figure><button class="frame" type="button"><span class="frame__chrome"><i></i><i></i><i></i><span>Enlarge</span></span><img src="img/scope.webp" alt="The Scope of work page: the item list grouped by category on the left and the floor plan with highlighted tags on the right" width="2400" height="1260" loading="lazy"></button><figcaption>Your items on the left and your drawings on the right. The highlighted tags on the plan mark where each item goes.</figcaption></figure>
+      <h3>Three ways to look</h3>
+      <div class="tabs" role="tablist" aria-label="Ways to view your items" data-tabs>
+        <button role="tab" id="v-cat" aria-controls="vp-cat" aria-selected="true">By category</button>
+        <button role="tab" id="v-loc" aria-controls="vp-loc" aria-selected="false" tabindex="-1">By location</button>
+        <button role="tab" id="v-draw" aria-controls="vp-draw" aria-selected="false" tabindex="-1">On your drawings</button>
+      </div>
+      <div role="tabpanel" id="vp-cat" aria-labelledby="v-cat"><p>Items are grouped by category, such as Lighting or Plumbing, so you can see what each trade installs. Each heading shows its subtotal.</p></div>
+      <div role="tabpanel" id="vp-loc" aria-labelledby="v-loc" hidden><p>Prefer to go room by room? Switch the list to group by location and filter to the room you want to review.</p></div>
+      <div role="tabpanel" id="vp-draw" aria-labelledby="v-draw" hidden><p>Every item is tagged on your floor plan or elevation, so you can see exactly where each material or fixture goes.</p></div>
+      <h3>Good to know</h3>
+      <details><summary>See where it goes</summary><div class="body"><p>Click any item and its tag is highlighted on the drawing. Zoom in for detail, or switch the drawing to full screen for more room.</p></div></details>
+      <details><summary>Quantities and totals</summary><div class="body"><p>Each line shows its quantity, and the running total sits at the bottom of the list.</p></div></details>
+      <details><summary>No photo yet?</summary><div class="body"><p>Item images appear once we share that selection with you for review. A blank image means it is still in progress on our side.</p></div></details>
+      <details><summary>Have a question about an item?</summary><div class="body"><p>Open it and use Discuss this item. <a href="#comments">See chapter five</a>.</p></div></details>
+      <nav class="next" aria-label="Chapter navigation"></nav>
+    </div>
+  </div>
+</section>
+
+<!-- ================= IV. SELECTIONS ================= -->
+<section class="chapter" id="selections" data-title="Reviewing and approving selections" data-num="IV" data-thumb="img/ch4-bath.webp" aria-labelledby="h-sel">
+  <div class="spread">
+    <div class="plate"><img src="img/ch4-bath.webp" alt="A brass tub filler beside a freestanding tub, with palm-leaf wallpaper behind" width="1400" height="1000" loading="lazy">
+      <div class="plate__cap"><span class="numeral">IV</span><p class="eyebrow">Selections</p></div></div>
+    <div class="read">
+      <header>
+        <p class="eyebrow rv" style="--d:0">Chapter four</p>
+        <h2 id="h-sel"><span class="line"><span style="--d:1">Reviewing and</span></span><span class="line"><span style="--d:2">approving selections</span></span></h2>
+        <span class="hair rv" style="--d:3"></span>
+        <p class="lede rv" style="--d:3">When selections are ready for you, they appear on your Selections page and you receive an email. This is where you make decisions.</p>
+      </header>
+      <figure><button class="frame" type="button"><span class="frame__chrome"><i></i><i></i><i></i><span>Enlarge</span></span><img src="img/selections.webp" alt="The Selections page: design proposals at the top, selections by category below, and tabs for Awaiting approval, Approved and To be decided" width="2400" height="986" loading="lazy"></button><figcaption>Design proposals sit at the top, with individual selections below. Use the tabs at the top right to switch between Awaiting approval, Approved and To be decided, and the menu next to "Selections by" to group them by category or by room.</figcaption></figure>
+      <h3>Three steps</h3>
+      <ol class="steps">
+        <li><span class="numeral">01</span><p><strong>Open Selections</strong> from the menu or from the action on your dashboard.</p></li>
+        <li><span class="numeral">02</span><p><strong>Review each item.</strong> Click an item to see its images, details and price. A tag like "4 options" means there are choices to pick from. Every option has been vetted for fit, quality and availability, so choose the one you love.</p></li>
+        <li><span class="numeral">03</span><p><strong>Approve, or comment.</strong> Approve when you are ready. If you are unsure, leave a comment instead of approving and your designer will follow up.</p></li>
+      </ol>
+      <h3>Design proposals</h3>
+      <p>For larger decisions, we group selections into a design proposal: a set of boards that shows a full room or concept together, such as all of your lighting. Open the proposal to review the boards, read and reply to our comments, and approve it as a whole. Approving a proposal approves every item in it.</p>
+      <div class="callout"><strong>Due dates matter</strong><p>Each selection may include a due date tied to lead times and your trades' schedules. Nothing is ordered without your approval, so timely decisions keep your project on schedule. If one person approves an item, everyone on the project is notified.</p></div>
+      <nav class="next" aria-label="Chapter navigation"></nav>
+    </div>
+  </div>
+</section>
+
+<!-- ================= V. COMMENTS ================= -->
+<section class="chapter" id="comments" data-title="Comments and notifications" data-num="V" data-thumb="img/ch5-nook.webp" aria-labelledby="h-com">
+  <div class="spread">
+    <div class="plate"><img src="img/ch5-nook.webp" alt="A breakfast nook with a channel-tufted banquette beside a checkerboard-floored kitchen" width="1400" height="1051" loading="lazy">
+      <div class="plate__cap"><span class="numeral">V</span><p class="eyebrow">Communication</p></div></div>
+    <div class="read">
+      <header>
+        <p class="eyebrow rv" style="--d:0">Chapter five</p>
+        <h2 id="h-com"><span class="line"><span style="--d:1">Comments and</span></span><span class="line"><span style="--d:2">notifications</span></span></h2>
+        <span class="hair rv" style="--d:3"></span>
+        <p class="lede rv" style="--d:3">Comments keep each question attached to the item it is about, so nothing gets lost in a text or email thread.</p>
+      </header>
+      <figure><button class="frame" type="button"><span class="frame__chrome"><i></i><i></i><i></i><span>Enlarge</span></span><img src="img/item-comments.webp" alt="An open item showing its room, quantity and selection, its tag highlighted on the plan, and the Discuss this item comment box" width="2400" height="1261" loading="lazy"></button><figcaption>An open item: its room, quantity and selection on the left, its tag highlighted on your plan, and Discuss this item at the bottom.</figcaption></figure>
+      <h3>How to leave a comment</h3>
+      <ol class="steps">
+        <li><span class="numeral">01</span><p><strong>Open the item</strong> from your Scope or Selections page.</p></li>
+        <li><span class="numeral">02</span><p><strong>Scroll to Discuss this item</strong> and type your question in the comment box. Type @ to mention a specific person on our team.</p></li>
+        <li><span class="numeral">03</span><p><strong>Click the arrow to send.</strong> Our team sees it and replies in the same thread.</p></li>
+      </ol>
+      <div class="callout"><strong>Tips for fast answers</strong><p>Keep one question per item, be specific ("Can this vanity be 48 inches?"), and for anything on site or time-sensitive, call or email your designer directly.</p></div>
+      <h3>Emails you will receive</h3>
+      <p>Materio emails you when we reply to or mention you in a comment, when a selection is approved or declined, when we post a new version of your plans, and when we send an invoice or a change order. Add Materio to your contacts so these land in your inbox.</p>
+      <nav class="next" aria-label="Chapter navigation"></nav>
+    </div>
+  </div>
+</section>
+
+<!-- ================= VI. BILLING ================= -->
+<section class="chapter" id="billing" data-title="Billing and payments" data-num="VI" data-thumb="img/ch6-bar.webp" aria-labelledby="h-bill">
+  <div class="spread">
+    <div class="plate"><img src="img/ch6-bar.webp" alt="A deep green kitchen bar with brass dome pendants and open brass shelving" width="1400" height="1050" loading="lazy">
+      <div class="plate__cap"><span class="numeral">VI</span><p class="eyebrow">Finances</p></div></div>
+    <div class="read">
+      <header>
+        <p class="eyebrow rv" style="--d:0">Chapter six</p>
+        <h2 id="h-bill"><span class="line"><span style="--d:1">Billing and</span></span><span class="line"><span style="--d:2">payments</span></span></h2>
+        <span class="hair rv" style="--d:3"></span>
+        <p class="lede rv" style="--d:3">Everything related to cost and payment lives on your Finances page. We invoice every Monday against your retainer, and each invoice is posted here and sent to you by email.</p>
+      </header>
+      <figure><button class="frame" type="button"><span class="frame__chrome"><i></i><i></i><i></i><span>Enlarge</span></span><img src="img/finances.webp" alt="The Finances page: cards for outstanding, retainer available and paid invoices above the project invoicing table" width="2400" height="702" loading="lazy"></button><figcaption>Your Finances page: outstanding balance, available retainer and paid invoices.</figcaption></figure>
+      <div class="cols">
+        <div><h4>Invoicing</h4><p>The cards at the top show what is outstanding, your available retainer and what you have paid. Click any invoice to open it, or use the download icon to save a copy.</p></div>
+        <div><h4>Selections</h4><p>Costs for the selections in your project, by item, by room and by category.</p></div>
+        <div><h4>Scope changes</h4><p>Change orders to review and sign. Nothing outside your approved scope moves forward without your signature.</p></div>
+      </div>
+      <!-- CHECKOUT SCREENSHOT: replace this .todo block with a <figure> like the ones above -->
+      <div class="todo" data-checkout><p class="label">Screenshot to add</p><p>An open invoice, or the invoice email, showing the Pay button and checkout page.</p></div>
+      <div class="ledger on-dark">
+        <p class="eyebrow">Ways to pay</p>
+        <h3>Choose what suits you</h3>
+        <div class="ways">
+          <div><span class="way">Zelle</span><span class="fee">No fee</span><p>info@jenniferkizzee.com</p><button class="btn copy" type="button" data-copy="info@jenniferkizzee.com">Copy email</button></div>
+          <div><span class="way">Check</span><span class="fee">No fee</span></div>
+          <div><span class="way">ACH</span><span class="fee">0.8%</span><p>Capped at $30 per transaction</p></div>
+          <div><span class="way">Card</span><span class="fee">3.65%</span></div>
+        </div>
+        <p>ACH and card payments are made online from the invoice. An ACH payment shows as Processing for up to about four business days, then updates to Paid on its own, so there is no need to pay twice.</p>
+        <div class="calc">
+          <label for="fee-amount">Compare the fee on an invoice</label>
+          <div class="amount"><span>$</span><input id="fee-amount" inputmode="decimal" autocomplete="off" value="5,000"></div>
+          <div class="rows" id="fee-rows"></div>
+          <p class="small">Example amount shown. Type your invoice total to compare; fees are worked out from the rates above.</p>
+        </div>
+      </div>
+      <nav class="next" aria-label="Chapter navigation"></nav>
+    </div>
+  </div>
+</section>
+
+<!-- ================= VII. TIPS ================= -->
+<section class="chapter" id="tips" data-title="Tips for staying organized" data-num="VII" data-thumb="img/ch7-living.webp" aria-labelledby="h-tips">
+  <div class="spread">
+    <div class="plate"><img src="img/ch7-living.webp" alt="A living room with arched built-in shelving around a black fireplace" width="1400" height="1050" loading="lazy">
+      <div class="plate__cap"><span class="numeral">VII</span><p class="eyebrow">Tips</p></div></div>
+    <div class="read">
+      <header>
+        <p class="eyebrow rv" style="--d:0">Chapter seven</p>
+        <h2 id="h-tips"><span class="line"><span style="--d:1">Tips for staying</span></span><span class="line"><span style="--d:2">organized</span></span></h2>
+        <span class="hair rv" style="--d:3"></span>
+        <p class="lede rv" style="--d:3">We build and organize your project boards for you, by room and by trade, so you never have to sort or file anything. These habits make the rest easy.</p>
+      </header>
+      <div class="tips">
+        <div><span class="label">Start on the dashboard</span><p>Every login, check your dashboard first. It is the to-do list for your project.</p></div>
+        <div><span class="label">Work room by room</span><p>Group your list by location and filter to one room, so you can focus on one space at a time.</p></div>
+        <div><span class="label">Use your drawings</span><p>Not sure where an item goes? Click it to see its tag highlighted on your floor plan or elevation.</p></div>
+        <div><span class="label">Watch due dates</span><p>Set aside a few minutes when we let you know selections are ready. Late approvals can push order dates and install schedules.</p></div>
+        <div><span class="label">Keep decisions in Materio</span><p>Approve and comment in Materio rather than by text. Your decisions are then on record and easy to find later.</p></div>
+        <div><span class="label">Bring in your partner</span><p>Want a spouse or partner on the project? Ask us to invite them. Everyone on the project sees approvals and updates.</p></div>
+        <div><span class="label">Look back in Notes</span><p>Meeting recaps and decisions we share are on your Notes page, so there is no need to dig through email.</p></div>
+        <div><span class="label">Save your invoices</span><p>Download paid invoices from Finances for your records at any time.</p></div>
+      </div>
+      <h3>Quick answers</h3>
+      <details><summary>I cannot find my invitation email</summary><div class="body"><p>It comes from hello@materioapp.com with the subject "Jennifer Kizzee Design has shared ... with you." Check your spam or promotions folder, then contact us and we will resend it.</p></div></details>
+      <details><summary>Do I need to download an app?</summary><div class="body"><p>No. Materio works in any web browser on your computer, tablet or phone. Materio's mobile app is built for design teams, so please use your browser.</p></div></details>
+      <details><summary>Can I just continue as a guest?</summary><div class="body"><p>Please create an account instead. An account is what lets you approve selections and receive updates.</p></div></details>
+      <details><summary>I am not sure about a selection</summary><div class="body"><p>Leave a comment instead of approving and your designer will follow up.</p></div></details>
+      <details><summary>My ACH payment still says Processing</summary><div class="body"><p>That is normal. ACH shows as Processing for up to about four business days, then updates to Paid on its own, so there is no need to pay twice.</p></div></details>
+      <nav class="next" aria-label="Chapter navigation"></nav>
+    </div>
+  </div>
+</section>
+
+<!-- ================= VIII. HELP ================= -->
+<section class="chapter" id="help" data-title="Need a hand?" data-num="VIII" data-thumb="img/closing.webp" aria-labelledby="h-help">
+  <div class="spread">
+    <div class="plate"><img src="img/closing.webp" alt="A walnut kitchen seen through an arched glass door" width="1200" height="1601" loading="lazy">
+      <div class="plate__cap"><span class="numeral">VIII</span><p class="eyebrow">We are here to help</p></div></div>
+    <div class="read">
+      <header>
+        <p class="eyebrow rv" style="--d:0">Chapter eight</p>
+        <h2 id="h-help"><span class="line"><span style="--d:1">Need a hand?</span></span></h2>
+        <span class="hair rv" style="--d:2"></span>
+        <p class="lede rv" style="--d:2">If you would like us to walk you through Materio, we are happy to set up a 15-minute call. We will share our screen, show you your project and answer any questions along the way. Reply to your designer or contact our office to book a time.</p>
+      </header>
+      <div class="contact">
+        <a href="tel:+18323047134"><span><small>Phone</small><span class="v">832-304-7134</span></span><span class="arrow" aria-hidden="true"></span></a>
+        <a href="mailto:info@jenniferkizzee.com?subject=Materio%20walkthrough%20call"><span><small>Email to book a call</small><span class="v">info@jenniferkizzee.com</span></span><span class="arrow" aria-hidden="true"></span></a>
+      </div>
+      <p class="fine">Please give us 48 hours' notice to schedule a meeting or call.</p>
+      <img class="mark" src="img/jennifer-kizzee-tertiary-deep-gray.svg" alt="" width="170" height="100" loading="lazy">
+      <nav class="next" aria-label="Chapter navigation"></nav>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot"><span>Jennifer Kizzee Design &middot; Materio client guide</span><a href="#top">Back to the cover</a></footer>
+
+<div class="toc" id="toc" role="dialog" aria-modal="true" aria-label="Contents" inert>
+  <button class="icon-btn toc__close" id="close-toc" type="button"><span class="lbl">Close</span><span class="x" aria-hidden="true"></span></button>
+  <div class="toc__list">
+    <p class="eyebrow">Contents</p>
+    <ol id="toc-list"></ol>
+    <div class="toc__foot"><span>832-304-7134</span><span>info@jenniferkizzee.com</span></div>
+  </div>
+  <div class="toc__photo" id="toc-photo"></div>
+</div>
+
+<div class="zoom" id="zoom" role="dialog" aria-modal="true" aria-label="Enlarged screenshot" inert>
+  <button class="close" id="zoom-close" type="button" aria-label="Close"><span class="x" aria-hidden="true"></span></button>
+  <figure><div class="pan"><img id="zoom-img" src="data:," alt=""></div><figcaption id="zoom-cap"></figcaption></figure>
+</div>
+
+<script src="guide.js?v=3"></script>
+</body>
+</html>
