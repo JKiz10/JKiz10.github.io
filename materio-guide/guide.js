@@ -1,5 +1,5 @@
 /* JKD Materio client guide: chapter navigation, contents overlay, lightbox,
-   checklist, tabs and the payment-fee calculator. No dependencies. */
+   checklist, tabs. No dependencies. */
 (() => {
   'use strict';
 
@@ -7,9 +7,6 @@
   const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const CHECKLIST_KEY = 'jkd-materio-checklist';
-  const ACH_RATE = 0.008;
-  const ACH_CAP = 30;
-  const CARD_RATE = 0.0365;
 
   const chapters = $$('.chapter');
   const ids = chapters.map((c) => c.id);
@@ -273,35 +270,6 @@
     });
   }
 
-  /* ---------- fee calculator ---------- */
-  const money = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' });
-  function initFees() {
-    const input = $('#fee-amount');
-    const rows = $('#fee-rows');
-    const methods = [
-      { name: 'Zelle', fee: () => 0 },
-      { name: 'Check', fee: () => 0 },
-      { name: 'ACH', fee: (a) => Math.min(a * ACH_RATE, ACH_CAP) },
-      { name: 'Card', fee: (a) => a * CARD_RATE },
-    ];
-    rows.innerHTML = methods.map((m) => `<div class="row"><span>${m.name}</span><div class="track"><div class="fill"></div></div><b></b></div>`).join('');
-    const update = () => {
-      const amount = Math.max(0, parseFloat(input.value.replace(/[^0-9.]/g, '')) || 0);
-      const fees = methods.map((m) => m.fee(amount));
-      const top = Math.max(...fees, 1);
-      $$('.row', rows).forEach((row, i) => {
-        $('.fill', row).style.width = `${(fees[i] / top) * 100}%`;
-        $('b', row).textContent = fees[i] === 0 ? 'No fee' : money.format(fees[i]);
-      });
-    };
-    input.addEventListener('input', update);
-    input.addEventListener('blur', () => {
-      const n = parseFloat(input.value.replace(/[^0-9.]/g, ''));
-      if (Number.isFinite(n)) input.value = n.toLocaleString('en-US', { maximumFractionDigits: 2 });
-    });
-    update();
-  }
-
   /* ---------- copy Zelle email ---------- */
   function initCopy() {
     $$('[data-copy]').forEach((btn) => {
@@ -349,7 +317,6 @@
   initZoom();
   initChecklist();
   initTabs();
-  initFees();
   initCopy();
   checkPdf();
   lift();

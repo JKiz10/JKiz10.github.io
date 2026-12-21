@@ -241,18 +241,6 @@ details .body p{margin:0}
 .ways .fee{display:block;font-family:var(--display);font-style:italic;font-size:1.35rem;color:var(--gold);margin-bottom:6px}
 .copy{margin-top:16px;min-height:40px;padding:0 16px;font-size:.64rem}
 @media (max-width:760px){.ways{grid-template-columns:repeat(2,minmax(0,1fr))}.ways > div:nth-child(3){padding-left:0;border-left:0}.ways > div:nth-child(-n+2){border-bottom:1px solid var(--rule-dark)}}
-.calc{margin-top:36px;padding-top:30px;border-top:1px solid var(--rule-dark)}
-.calc label{display:block;font:400 .7rem/1.5 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
-.amount{display:flex;align-items:baseline;gap:6px;max-width:340px;border-bottom:1px solid rgba(255,255,255,.4);transition:border-color var(--fast)}
-.amount:focus-within{border-color:var(--gold)}
-.amount span{font-family:var(--display);font-size:2.2rem;color:rgba(255,255,255,.7)}
-.amount input{flex:1;width:100%;border:0;background:transparent;color:#fff;font:300 2.4rem/1.3 var(--display);padding:4px 0;outline:none}
-.rows{display:grid;gap:14px;margin-top:28px}
-.row{display:grid;grid-template-columns:5.5rem minmax(0,1fr) 7rem;align-items:center;gap:16px;font-size:.92rem;color:rgba(255,255,255,.82)}
-.row .track{height:1px;background:rgba(255,255,255,.16)}
-.row .fill{height:3px;margin-top:-1px;background:var(--gold);transition:width .7s var(--ease)}
-.row b{font-weight:400;text-align:right;color:#fff;font-variant-numeric:tabular-nums}
-.small{font-size:.82rem;color:rgba(255,255,255,.62);margin:18px 0 0}
 
 /* ---------- tips ---------- */
 .tips{display:grid;grid-template-columns:1fr;border-top:1px solid var(--rule)}
@@ -338,7 +326,7 @@ details .body p{margin:0}
   .toc a{transform:none}
 }
 @media print{
-  .bar,.curtain,.toc,.zoom,.next,.calc,.btns,.cover__scroll,.copy,body::after{display:none!important}
+  .bar,.curtain,.toc,.zoom,.next,.btns,.cover__scroll,.copy,body::after{display:none!important}
   .paged .chapter{display:block!important}
   .plate{position:relative;height:40vh}
   [role=tabpanel][hidden]{display:block!important}
